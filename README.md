@@ -55,4 +55,4 @@ Aplicação web com API REST e interface para gerenciamento de usuários.
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/silvaitalo/) · [E-mail](mailto:silva_italo190@hotmail.com) · [Portfólio](https://italossilva.github.io)
+[LinkedIn](https://www.linkedin.com/in/italo-silvaa/) · [E-mail](mailto:silva_italo190@hotmail.com) · [Portfólio](https://italossilva.github.io)
