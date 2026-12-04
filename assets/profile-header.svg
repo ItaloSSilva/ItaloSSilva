@@ -1,38 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-labelledby="title description">
   <title id="title">Italo Souza Silva — Analista de Dados</title>
-  <desc id="description">Banner escuro com um gráfico de série temporal em tons de verde-azulado.</desc>
+  <desc id="description">Banner em preto-violeta com gráfico de séries temporais em lavanda e ciano.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101827"/>
-      <stop offset="1" stop-color="#0b1220"/>
+      <stop offset="0" stop-color="#100d18"/>
+      <stop offset=".55" stop-color="#0c0b11"/>
+      <stop offset="1" stop-color="#11101a"/>
     </linearGradient>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#54d6c5"/>
-      <stop offset="1" stop-color="#72a7ff"/>
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset=".72" stop-color="#8b7cf6"/>
+      <stop offset="1" stop-color="#55c9df"/>
     </linearGradient>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#34d399" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1280" height="280" rx="22" fill="url(#background)"/>
   <circle cx="1010" cy="145" r="290" fill="url(#glow)"/>
-  <g stroke="#cbd5e1" stroke-opacity=".09" stroke-width="1">
+  <g stroke="#c4b5fd" stroke-opacity=".09" stroke-width="1">
     <path d="M650 48H1220M650 96H1220M650 144H1220M650 192H1220M650 240H1220"/>
     <path d="M710 38V246M830 38V246M950 38V246M1070 38V246M1190 38V246"/>
   </g>
   <path d="M675 207 C720 194 740 216 781 174 S844 185 885 143 S951 162 991 119 S1052 137 1097 96 S1156 113 1207 62"
         fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
-  <g fill="#0b1220" stroke="#6de0ca" stroke-width="3">
+  <g fill="#100d18" stroke="#b9a5ff" stroke-width="3">
     <circle cx="781" cy="174" r="6"/>
     <circle cx="885" cy="143" r="6"/>
     <circle cx="991" cy="119" r="6"/>
     <circle cx="1097" cy="96" r="6"/>
     <circle cx="1207" cy="62" r="6"/>
   </g>
-  <rect x="64" y="58" width="34" height="4" rx="2" fill="#54d6c5"/>
-  <text x="64" y="111" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="700" letter-spacing=".2">Italo Souza Silva</text>
-  <text x="64" y="153" fill="#8fe6d7" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="600" letter-spacing="2">ANALISTA DE DADOS</text>
-  <text x="64" y="193" fill="#b7c3d4" font-family="Inter, Segoe UI, sans-serif" font-size="16">Python · Análise exploratória · Séries temporais</text>
-  <text x="64" y="231" fill="#718096" font-family="Inter, Segoe UI, sans-serif" font-size="13" letter-spacing="1.5">EXPLORANDO DADOS. ENCONTRANDO PADRÕES.</text>
+  <rect x="64" y="58" width="34" height="4" rx="2" fill="#a78bfa"/>
+  <text x="64" y="111" fill="#f5f3ff" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="700" letter-spacing=".2">Italo Souza Silva</text>
+  <text x="64" y="153" fill="#c4b5fd" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="600" letter-spacing="2">ANALISTA DE DADOS</text>
+  <text x="64" y="193" fill="#d1cedc" font-family="Inter, Segoe UI, sans-serif" font-size="16">Python · Análise exploratória · Séries temporais</text>
+  <text x="64" y="231" fill="#918a9f" font-family="Inter, Segoe UI, sans-serif" font-size="13" letter-spacing="1.5">EXPLORANDO DADOS. ENCONTRANDO PADRÕES.</text>
 </svg>
