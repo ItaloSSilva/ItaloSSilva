@@ -1,13 +1,9 @@
-# Italo Souza Silva
-
-<p align="center">
-  <strong>Analista de Dados</strong> · Python · Análise exploratória · Séries temporais
-</p>
+  <p align="center">
+    <img src="assets/profile-header.svg" alt="Italo Souza Silva — Analista de Dados, com foco em Python, análise exploratória e séries temporais" width="100%">
+  </p>
 <p align="center">
   Brasil · Português (nativo) · Inglês (fluente)
 </p>
-
----
 
 ## Sobre
 
@@ -15,13 +11,30 @@ Analista de Dados com interesse em transformar perguntas em análises claras e r
 
 ## Projetos em destaque
 
-- **[Análise de séries temporais — Team Fortress 2](https://github.com/ItaloSSilva/tf2-time-series-analysis)**  
+  ### [Análise de séries temporais — Team Fortress 2](https://github.com/ItaloSSilva/tf2-time-series-analysis)
+
   Investiga a evolução da base de jogadores e a relação temporal entre as ações da comunidade e o combate aos bots.  
   `Python` · `Pandas` · `Jupyter` · `Matplotlib` · `Seaborn`
-- **[NTweaks](https://github.com/ItaloSSilva/NTweaks)**  
+
+  <p align="center">
+    <a href="https://github.com/ItaloSSilva/tf2-time-series-analysis">
+      <img src="assets/tf2-time-series.png" alt="Gráfico original do projeto: média móvel de jogadores do Team Fortress 2 entre 2019 e 2026, com eventos da comunidade e ações da Valve destacados." width="100%">
+    </a>
+  </p>
+
+  ### [NTweaks](https://github.com/ItaloSSilva/NTweaks)
+
   Utilitário nativo para Windows com monitoramento de hardware e ajustes reversíveis do sistema.  
   `C#` · `WPF` · `.NET`
-- **[Cadastro de usuários](https://github.com/ItaloSSilva/cadastro-de-usuarios)**  
+
+  <p align="center">
+    <a href="https://github.com/ItaloSSilva/NTweaks">
+      <img src="assets/ntweaks-icon.png" alt="Ícone oficial do NTweaks" width="112">
+    </a>
+  </p>
+
+  ### [Cadastro de usuários](https://github.com/ItaloSSilva/cadastro-de-usuarios)
+
   Aplicação web com API REST e interface para gerenciamento de usuários.  
   `Node.js` · `Express` · `Prisma` · `React`
 
