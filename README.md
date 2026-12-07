@@ -41,11 +41,17 @@ Utilitário nativo para Windows com monitoramento de hardware e ajustes reversí
   </a>
 </p>
 
-### [Cadastro de usuários](https://github.com/ItaloSSilva/cadastro-de-usuarios)
+### [Paralaxe](https://github.com/ItaloSSilva/Paralaxe)
 
-Aplicação web com API REST e interface para gerenciamento de usuários.
+Plataforma analítica de FIIs que compara retorno nominal e desempenho real corrigido pelo IPCA, CDI/Selic e IPCA + 6%.
 
-`Node.js` · `Express` · `Prisma` · `React`
+`Python` · `DuckDB` · `Next.js` · `TypeScript`
+
+<p align="center">
+  <a href="https://github.com/ItaloSSilva/Paralaxe">
+    <img src="https://raw.githubusercontent.com/ItaloSSilva/Paralaxe/main/web/public/paralaxe-demo.gif" alt="Demonstração da plataforma Paralaxe: análise de retorno real e nominal de FIIs." width="100%">
+  </a>
+</p>
 
 ## Ferramentas
 
